@@ -1,0 +1,136 @@
+#intro {
+    height: 750px;
+    /* margin-top: 80px; */
+   
+    background-image: url(../assets/images/Background_Intro.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 75%;
+
+}
+
+#info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 1040px;
+    height: 447px;
+    margin-inline: auto;
+    padding-top: 120px;
+
+    header {
+        width: 680px;
+        height: 327px;
+        display: flex;
+        margin-bottom: 80px;
+        flex-direction: column;
+        align-content: center;
+        text-align: center;
+
+        color: var(--gray-300);
+
+        span {
+            color: var(--red);
+        }
+
+        h2 {
+            font: var(--subtitle);
+            color: var(--gray-200);
+        }
+
+        h1 {
+            font: var(--title-lg);
+        }
+
+        #avatar {
+            position: relative;
+            width: 112px;
+            height: 112px;
+            margin: auto;
+            margin-bottom: 56px;
+
+            div:first-child {
+                display: flex;
+                width: 112px;
+                height: 100px;
+                position: absolute;
+                justify-content: end;
+                align-items: end;
+                
+                
+                img {
+                    width: 38px;
+                    height: 32px;
+                    object-fit: cover;
+                }
+            }
+
+            div:last-child {
+                
+                img {
+                    width: 100px;
+                    height: 100px;
+                    border: 2px solid var(--red);
+                    border-radius: 50%;
+                    padding: 4px;
+                }
+            }
+        }
+
+        .title {
+            margin-bottom: 20px;
+            h2 {
+                margin-bottom: 8px;
+            }
+        }
+
+    }
+}
+
+#tags {
+    width: 1040px;
+    font: var(--text-md);
+    color: var(--gray-200);
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+
+    div {
+        height: 40px;
+        display: flex;
+        align-items: center;
+        padding-inline: 16px;
+        width: fit-content;
+        background-color: var(--gray-400);
+        border-radius: 20px;
+        gap: 8px;
+    }
+
+    img {
+        width: 24px;
+        height: 24px;
+    }
+
+    
+}
+
+.icone-svg-gray {
+    filter: brightness(0) saturate(100%) invert(88%) sepia(19%) saturate(106%) hue-rotate(185deg) brightness(87%) contrast(90%);
+}
+
+.icone-svg-red {
+  filter: brightness(0) saturate(100%) invert(63%) sepia(38%) saturate(5057%) hue-rotate(316deg) brightness(93%) contrast(90%);
+  /* Este filtro tenta converter para vermelho, mas o resultado varia */
+}
+
+.icone-svg-blue {
+    filter: brightness(0) saturate(100%) invert(56%) sepia(96%) saturate(1740%) hue-rotate(180deg) brightness(88%) contrast(93%);
+}
+
+.icone-svg-yellow {
+    filter: brightness(0) saturate(100%) invert(93%) sepia(78%) saturate(7041%) hue-rotate(312deg) brightness(97%) contrast(89%);
+}
+
+.icone-svg-green {
+    filter: brightness(0) saturate(100%) invert(72%) sepia(18%) saturate(1184%) hue-rotate(49deg) brightness(92%) contrast(87%);
+}
