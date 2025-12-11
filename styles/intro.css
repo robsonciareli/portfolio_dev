@@ -1,11 +1,24 @@
 #intro {
     height: 750px;
-    /* margin-top: 80px; */
    
     background-image: url(../assets/images/Background_Intro.jpg);
     background-repeat: no-repeat;
     background-position: center;
     background-size: 75%;
+
+    .carret {
+        position: relative;
+        display: flex;
+        justify-content: center;
+
+        img {
+            position: fixed;
+            margin-top: 661px;
+            width: 32px;
+            height: 32px;
+            object-fit: cover;
+        }
+    }
 
 }
 
