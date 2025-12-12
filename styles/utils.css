@@ -1,0 +1,24 @@
+.subtitle {
+    font: var(--subtitle);
+}
+
+.title-md {
+    font: var(--title-md);
+    color: var(--gray-100);
+}
+
+.title-sm {
+    font: var(--title-sm);
+}
+
+.text-sm {
+    font: var(--text-sm);
+}
+
+.red {
+    color: var(--red);
+}
+
+.jc-center {
+    justify-content: center;
+}
