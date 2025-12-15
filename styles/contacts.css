@@ -1,0 +1,60 @@
+#contacts {
+    display: grid;
+    padding-block: 128px 200px;
+    background-image: url(../assets/images/Background_Contacts.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 75%;
+
+    header {
+        row-gap: 8px;
+        margin-bottom: 48px;
+        
+        h2, h3, p {
+            text-align: center;
+        }
+
+        p {
+            color: var(--gray-200);
+        }
+    }
+
+    .links {
+        display: flex;
+        flex-direction: column;
+        margin-inline: auto;
+        row-gap: 16px;
+
+        a {
+            display: flex;
+            align-items: center;
+            column-gap: 12px;
+            padding: 20px;
+            width: 400px;
+            height: 68px;
+            background-color: var(--gray-400);
+            border-radius: 8px;
+            text-decoration: none;
+
+            p {
+                font: var(--text-md);
+                color: var(--gray-200);
+            }
+
+            img:first-child {
+                width: 28px;
+                height: 28px;
+            }
+
+            img:last-child {
+                margin-left: auto;
+                width: 20px;
+                height: 20px;
+            }
+
+            span {
+                font: var(--text-md);
+            }
+        }
+    }
+}

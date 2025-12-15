@@ -11,12 +11,20 @@
     font: var(--title-sm);
 }
 
+.text-md {
+    font: var(--text-md);
+}
+
 .text-sm {
     font: var(--text-sm);
 }
 
 .red {
     color: var(--red);
+}
+
+.purple {
+    color: var(--purple);
 }
 
 .jc-center {
