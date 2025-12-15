@@ -125,28 +125,3 @@
     }
 
 }
-
-.double-arrow-down {
-    filter: brightness(0) saturate(100%) invert(54%) sepia(94%) saturate(75%) hue-rotate(186deg) brightness(88%) contrast(77%);
-}
-
-.icone-svg-gray {
-    filter: brightness(0) saturate(100%) invert(88%) sepia(19%) saturate(106%) hue-rotate(185deg) brightness(87%) contrast(90%);
-}
-
-.icone-svg-red {
-  filter: brightness(0) saturate(100%) invert(63%) sepia(38%) saturate(5057%) hue-rotate(316deg) brightness(93%) contrast(90%);
-  /* Este filtro tenta converter para vermelho, mas o resultado varia */
-}
-
-.icone-svg-blue {
-    filter: brightness(0) saturate(100%) invert(56%) sepia(96%) saturate(1740%) hue-rotate(180deg) brightness(88%) contrast(93%);
-}
-
-.icone-svg-yellow {
-    filter: brightness(0) saturate(100%) invert(93%) sepia(78%) saturate(7041%) hue-rotate(312deg) brightness(97%) contrast(89%);
-}
-
-.icone-svg-green {
-    filter: brightness(0) saturate(100%) invert(72%) sepia(18%) saturate(1184%) hue-rotate(49deg) brightness(92%) contrast(87%);
-}

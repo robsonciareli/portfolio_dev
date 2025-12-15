@@ -1,15 +1,14 @@
 #works {
     width: 100%;
-    margin-block: auto;
     display: flex;
     align-items: center;
     flex-direction: column;
+    padding-block: 72px 144px;
 
-
-        
-    .title {
-        margin-top: 72px;
+    header {
+        /* margin-top: 72px; */
         row-gap: 8px;
+        margin-bottom: 56px;
         
         h2, h3 {
             text-align: center;
@@ -20,7 +19,6 @@
         width: 1040px;
         display: grid;
         grid-template-columns: 1fr 1fr 1fr;
-        margin-top: 56px;
         gap:24px;
 
         .card {
